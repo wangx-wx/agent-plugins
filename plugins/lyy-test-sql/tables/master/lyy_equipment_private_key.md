@@ -35,7 +35,7 @@ use_cases:
 ### 查设备密钥
 
 ```sql
-SELECT lyy_equipment_private_key_id, unique_code, private_key, password FROM adempiere.lyy_equipment_private_key WHERE unique_code=？;
+SELECT lyy_equipment_private_key_id, unique_code, private_key, password FROM adempiere.lyy_equipment_private_key WHERE unique_code='0000000087150504';
 ```
 
 ## 索引

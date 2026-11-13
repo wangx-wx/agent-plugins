@@ -61,4 +61,4 @@ order by created desc) as t LIMIT 10000
 - UNIQUE: (order_id, equipment_value)
 - INDEX: (user_id, equipment_value, device_status, updated)
 - INDEX: equipment_id
-- INDEX: (store_id, merchant_id, created)
+- INDEX: (store_id, merchant_id, created DESC)

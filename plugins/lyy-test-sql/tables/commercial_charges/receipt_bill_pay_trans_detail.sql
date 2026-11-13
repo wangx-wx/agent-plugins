@@ -37,7 +37,7 @@ COMMENT ON COLUMN receipt_bill_pay_trans_detail.createdby is '创建人';
 COMMENT ON COLUMN receipt_bill_pay_trans_detail.updated is '更新时间';
 COMMENT ON COLUMN receipt_bill_pay_trans_detail.updatedby is '更新人';
 COMMENT ON COLUMN receipt_bill_pay_trans_detail.remark is '备注';
-COMMENT ON TABLE receipt_bill_pay_trans_detail is '收款账单支付交易表';
+COMMENT ON TABLE receipt_bill_pay_trans_detail is '收款账单支付交易明细表';
 CREATE UNIQUE INDEX pk_receipt_bill_pay_trans_detail ON receipt_bill_pay_trans_detail USING btree (id);
 CREATE INDEX idx_receipt_bill_pay_trans_detail_mc ON receipt_bill_pay_trans_detail USING btree (merchant_id, created);
 CREATE INDEX idx_receipt_bill_pay_trans_detail_rbi ON receipt_bill_pay_trans_detail USING btree (receipt_bill_id);

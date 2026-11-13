@@ -15,7 +15,7 @@ use_cases:
 | 字段 | 类型 | 说明 |
 |---|---|---|
 | id | numeric(12,0) | ID |
-| user_id | numeric(10,0) | 商家ID |
+| user_id | numeric(10,0) | 用户ID |
 | activity_info | jsonb | 记录退款及投诉次数 |
 | created_time | timestamp without time zone | 创建时间 |
 | updated_time | timestamp without time zone | 更新时间 |

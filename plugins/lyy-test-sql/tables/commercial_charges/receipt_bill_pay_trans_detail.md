@@ -3,7 +3,7 @@ table: receipt_bill_pay_trans_detail
 database: commercial_charges
 domain: 中台
 dbDictId: 10089
-description: 收款账单支付交易表
+description: 收款账单支付交易明细表
 use_cases:
   - 查询账单支付交易详情表
 ---

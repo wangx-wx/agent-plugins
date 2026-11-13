@@ -5,7 +5,7 @@ domain: 按摩
 dbDictId: 10087
 description: 用户活动领取记录表
 use_cases:
-  - —
+  - 用户活动卷
 ---
 
 # promotion_activity_user

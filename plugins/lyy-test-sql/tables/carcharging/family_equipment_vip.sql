@@ -1,7 +1,7 @@
 -- family_equipment_vip
 -- 库：carcharging
 -- 业务分类：汽充桩
--- 使用场景：家充设备活动表
+-- 使用场景：家充设备收费记录
 
 CREATE TABLE family_equipment_vip (
     id bigint NOT NULL,
@@ -34,7 +34,7 @@ COMMENT ON COLUMN family_equipment_vip.vip_end_time is 'vip过期时间';
 COMMENT ON COLUMN family_equipment_vip.created is '创建时间';
 COMMENT ON COLUMN family_equipment_vip.created_by is '创建人';
 COMMENT ON COLUMN family_equipment_vip.updated is '修改时间';
-COMMENT ON COLUMN family_equipment_vip.updated_by is '创建人';
+COMMENT ON COLUMN family_equipment_vip.updated_by is '修改人';
 COMMENT ON COLUMN family_equipment_vip.organization_id is '组织Id';
 COMMENT ON COLUMN family_equipment_vip.deleted is '软删除';
 COMMENT ON COLUMN family_equipment_vip.insurance_type is '保险类型 0无1次卡2日卡,3月卡,4年卡';
@@ -45,6 +45,6 @@ COMMENT ON COLUMN family_equipment_vip.guarantee_end_time is '质保结束时间
 COMMENT ON COLUMN family_equipment_vip.extended_warranty_start_time is '维修开始时间';
 COMMENT ON COLUMN family_equipment_vip.extended_warranty_end_time is '维修结束时间';
 COMMENT ON COLUMN family_equipment_vip.vip_template_id is 'vip收费模板id';
-COMMENT ON TABLE family_equipment_vip is '家充设备收费';
+COMMENT ON TABLE family_equipment_vip is '家充设备收费记录';
 CREATE UNIQUE INDEX family_equipment_vip_pkey ON family_equipment_vip USING btree (id);
 CREATE UNIQUE INDEX family_equipment_vip_equipment_code_uindex ON family_equipment_vip USING btree (equipment_code);

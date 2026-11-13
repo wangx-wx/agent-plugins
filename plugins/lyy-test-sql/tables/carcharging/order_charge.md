@@ -44,8 +44,8 @@ use_cases:
 | price_model_id | bigint | 当时使用的计费模型id |
 | equipment_statute_type | bigint | 充电规约类型 |
 | created | timestamp without time zone | 创建时间 |
-| created_by | bigint | 创建时间 |
-| updated | timestamp without time zone | 结束时间 |
+| created_by | bigint | 创建人 |
+| updated | timestamp without time zone | 更新时间 |
 | updated_by | bigint | 更新人 |
 | organization_id | bigint | 组织Id |
 | deleted | boolean | 软删除 |
@@ -94,7 +94,7 @@ select * from  order_charge where merchant_id =1036438 and member_id=34293078 an
 
 - PK: id
 - UNIQUE: out_trade_id
-- INDEX: (equipment_code, finish_time)
+- INDEX: (equipment_code, finish_time DESC)
 - INDEX: member_id
 - INDEX: out_side_order_no
 - INDEX: (merchant_member_id, created)

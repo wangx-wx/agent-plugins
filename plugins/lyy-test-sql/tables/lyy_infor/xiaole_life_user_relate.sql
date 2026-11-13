@@ -25,7 +25,7 @@ CREATE TABLE xiaole_life_user_relate (
     open_nickname character varying(100)
 );
 COMMENT ON COLUMN xiaole_life_user_relate.id is 'ID';
-COMMENT ON COLUMN xiaole_life_user_relate.subject_platform is '接入主体所在平台:微信、支付宝、抖音等';
+COMMENT ON COLUMN xiaole_life_user_relate.subject_platform is '接入主体所在平台:微信公众号(1)、微信小程序(2)、支付宝(3)、抖音(4)、乐爽(5)、乐摇摇(6)、汉拓(7)；字段值为英文简称：leshuang、leyaoyao、hantuo、le_charging';
 COMMENT ON COLUMN xiaole_life_user_relate.subject_app_id is '接入主体应用id';
 COMMENT ON COLUMN xiaole_life_user_relate.subject_app_name is '接入主体应用名称';
 COMMENT ON COLUMN xiaole_life_user_relate.subject_app_secret is '接入主体应用密钥';

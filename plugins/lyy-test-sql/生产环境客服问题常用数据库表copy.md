@@ -256,7 +256,7 @@ select * from  system_charge_config where lyy_equipment_type_id in(1000078)
 | --- | --- | --- |
 | `infra_station` | 站点 | [carcharging/infra_station.sql](./tables/carcharging/infra_station.sql) |
 | `order_charge` | 订单 | [carcharging/order_charge.sql](./tables/carcharging/order_charge.sql) |
-| `family_equipment_vip` | 家充设备活动表 | [carcharging/family_equipment_vip.sql](./tables/carcharging/family_equipment_vip.sql) |
+| `family_equipment_vip` | 家充设备收费记录 | [carcharging/family_equipment_vip.sql](./tables/carcharging/family_equipment_vip.sql) |
 | `member_user_info` | 用户表 | [carcharging/member_user_info.sql](./tables/carcharging/member_user_info.sql) |
 
 ```sql
@@ -266,7 +266,7 @@ select * from  infra_station where merchant_id =1036030 and station_id=1123364
 -- 【order_charge】订单
 select * from  order_charge where merchant_id =1036438 and member_id=34293078 and pay_id='PA1105220915172024342930788074'
 
--- 【family_equipment_vip】家充设备活动表
+-- 【family_equipment_vip】家充设备收费记录
 select * from  family_equipment_vip where equipment_code ='880240422'
 
 -- 【member_user_info】用户表
@@ -335,10 +335,10 @@ select * from um_account where user_id='2200007861' and merchant_id=1035814 orde
 select * from um_account_benefit where user_id='2200009773'and merchant_id=1035814  order by update_time  desc ;
 
 -- 【um_benefit_scope】权益范围
-select * from lyy.um_benefit_scope where benefit_id ='1152274125952294912'
+select * from um_benefit_scope where benefit_id ='1152274125952294912'
 
 -- 【um_benefit】权益类型
-select * from lyy.um_benefit where merchant_id ='1035814' order by create_time desc
+select * from um_benefit where merchant_id ='1035814' order by create_time desc
 ```
 
 **库：`selectdb_payment`**（5 张表）
@@ -349,7 +349,7 @@ select * from lyy.um_benefit where merchant_id ='1035814' order by create_time d
 | `dwd_payment_refund_record_trade` | 查询退款交易 | [selectdb_payment/dwd_payment_refund_record_trade.sql](./tables/selectdb_payment/dwd_payment_refund_record_trade.sql) |
 | `ads_order_info_agg` | 查询订单信息 | [selectdb_payment/ads_order_info_agg.sql](./tables/selectdb_payment/ads_order_info_agg.sql) |
 | `ods_unified_redeem_order` | 经营统计查抖音核销数据、经营统计查美团核销数据 | [selectdb_payment/ods_unified_redeem_order.sql](./tables/selectdb_payment/ods_unified_redeem_order.sql) |
-| `ads_payment_equipment_record_di` | 经营统计每日的收入概览、启动概览、储值概览、每日经营趋势、收款金额趋势、时段经营趋势、收款分析 | [selectdb_payment/ads_payment_equipment_record_di.sql](./tables/selectdb_payment/ads_payment_equipment_record_di.sql) |
+| `ads_payment_equipment_record_di` | 经营统计每日的收入概览、每日经营趋势、收款金额趋势、时段经营趋势、收款分析 | [selectdb_payment/ads_payment_equipment_record_di.sql](./tables/selectdb_payment/ads_payment_equipment_record_di.sql) |
 
 ```sql
 CREATE TABLE `dwd_payment_payment_record_trade` (
@@ -1060,7 +1060,7 @@ select * from ods_unified_redeem_order where distributor_id ='1073579' and `day`
 -- 【ods_unified_redeem_order】经营统计查美团核销数据
 select * from ods_unified_redeem_order where distributor_id ='1073579' and `day` ='2026-07-17'
 
--- 【ads_payment_equipment_record_di】经营统计每日的收入概览、启动概览、储值概览、每日经营趋势、收款金额趋势、时段经营趋势、收款分析
+-- 【ads_payment_equipment_record_di】经营统计每日的收入概览、每日经营趋势、收款金额趋势、时段经营趋势、收款分析
 select * from ads_payment_equipment_record_di aperd where ds='2026-07-24' and distributor_id ='1399163' and `type` ='商家维度'
 ```
 
@@ -1146,7 +1146,7 @@ select * from xiaole_user_points_record xupr where user_id ='2399' order by crea
 select * from xiaole_life_user xlu where telephone in ('15915908118')
 
 -- 【xiaole_life_user_relate】查app用户与lyy、ls系统用户关联关系
-select* from xiaole_life_user_relate xlur  where platform_user_id ='2200009261' and subject_platform ='leyaoyao'order by create_time  desc
+select* FROM xiaole_life_user_relate xlur  where platform_user_id ='2200009261' and subject_platform ='leyaoyao'order by create_time  desc
 
 -- 【xiaole_black_user】查不跳转app用户黑名单
 select * from xiaole_black_user where black_type = 4
@@ -1183,16 +1183,16 @@ select *  from refund_order_info roi where distributor_id ='2347269' and refund_
 
 ```sql
 -- 【device】查设备初始化
-SELECT * FROM lyy.device WHERE device_id=？;
+SELECT * FROM device WHERE device_id='87150504';
 
 -- 【iot_equipment】查设备信息
-SELECT id, unique_code, iccid, imei, login_flag, factory, mainboard_factory, mainboard_model, factory_model, hardware_model, hardware_project, interface_type, bluetooth_mac, mac, firmware_version, business_version_no, initial_time, factory_type, device_type, status, hardware_flag, gateway, category, firmware_business_no, firmware_underlay_no, private_key, pkey_password, bluetooth_key FROM lyy.iot_equipment WHERE unique_code=？;
+SELECT id, unique_code, iccid, imei, login_flag, factory, mainboard_factory, mainboard_model, factory_model, hardware_model, hardware_project, interface_type, bluetooth_mac, mac, firmware_version, business_version_no, initial_time, factory_type, device_type, status, hardware_flag, gateway, category, firmware_business_no, firmware_underlay_no, private_key, pkey_password, bluetooth_key FROM iot_equipment WHERE unique_code='0000000087150504';
 
 -- 【iot_equipment_setting】查设备对应的协议
-SELECT id, equipment_id, product_number, system_version, is_pulse, app_version, signal,protocol_id, gps_support, return_ability, low_power FROM lyy.iot_equipment_setting WHERE equipment_id=？;
+SELECT id, equipment_id, product_number, system_version, is_pulse, app_version, signal,protocol_id, gps_support, return_ability, low_power FROM iot_equipment_setting WHERE equipment_id=1258164;
 
 -- 【iot_equipment_docking】查安卓设备信息
-SELECT id, equipment_id, equipment_value, app_id, app_secret, app_uuid, switch_type, face_equipment_type, serial_unique_code, app_type, android_unique_code, third_factory,  connect_type, connect_mode, protocol_version, mainboard_id FROM lyy.iot_equipment_docking WHERE equipment_value=？;
+SELECT id, equipment_id, equipment_value, app_id, app_secret, app_uuid, switch_type, face_equipment_type, serial_unique_code, app_type, android_unique_code, third_factory,  connect_type, connect_mode, protocol_version, mainboard_id FROM iot_equipment_docking WHERE equipment_value='87150504';
 ```
 
 **库：`master`**（1 张表）
@@ -1203,7 +1203,7 @@ SELECT id, equipment_id, equipment_value, app_id, app_secret, app_uuid, switch_t
 
 ```sql
 -- 【lyy_equipment_private_key】查设备密钥
-SELECT lyy_equipment_private_key_id, unique_code, private_key, password FROM adempiere.lyy_equipment_private_key WHERE unique_code=？;
+SELECT lyy_equipment_private_key_id, unique_code, private_key, password FROM adempiere.lyy_equipment_private_key WHERE unique_code='0000000087150504';
 ```
 
 ### 支付

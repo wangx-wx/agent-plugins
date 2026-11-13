@@ -44,6 +44,7 @@ select * from lyy_charging_equipment_port where unique_code='0000000087150504'
 ## 索引
 
 - PK: id
+- INDEX: station_id
 - INDEX: merchant_id
 - INDEX: unique_code
 - INDEX: (unique_code, merchant_id)

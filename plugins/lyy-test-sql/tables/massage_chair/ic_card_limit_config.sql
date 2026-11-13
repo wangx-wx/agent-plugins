@@ -18,7 +18,7 @@ CREATE TABLE ic_card_limit_config (
 COMMENT ON COLUMN ic_card_limit_config.merchant_id is '商家ID';
 COMMENT ON COLUMN ic_card_limit_config.store_id is '场地ID';
 COMMENT ON COLUMN ic_card_limit_config.day_limit_amount is '日限制使用金额';
-COMMENT ON COLUMN ic_card_limit_config.month_limit_amount is '日限制使用金额';
+COMMENT ON COLUMN ic_card_limit_config.month_limit_amount is '月限制使用金额';
 COMMENT ON COLUMN ic_card_limit_config.create_time is '创建时间';
 COMMENT ON COLUMN ic_card_limit_config.update_time is '更新时间';
 COMMENT ON COLUMN ic_card_limit_config.create_by is '创建人';

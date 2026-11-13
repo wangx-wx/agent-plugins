@@ -50,5 +50,5 @@ select * from wash_product_order
 
 - PK: id
 - INDEX: (user_id, status, product_type, created_time)
-- INDEX: (product_type, status, created_time)
+- INDEX: (product_type, status, created_time DESC)
 - INDEX: out_trade_no

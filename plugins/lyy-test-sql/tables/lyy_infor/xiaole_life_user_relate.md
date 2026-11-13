@@ -15,7 +15,7 @@ use_cases:
 | 字段 | 类型 | 说明 |
 |---|---|---|
 | id | bigint | ID |
-| subject_platform | character varying(20) | 接入主体所在平台:微信、支付宝、抖音等 |
+| subject_platform | character varying(20) | 接入主体所在平台:微信公众号(1)、微信小程序(2)、支付宝(3)、抖音(4)、乐爽(5)、乐摇摇(6)、汉拓(7)；字段值为英文简称：leshuang、leyaoyao、hantuo、le_charging |
 | subject_app_id | character varying(64) | 接入主体应用id |
 | subject_app_name | character varying(64) | 接入主体应用名称 |
 | subject_app_secret | character varying(64) | 接入主体应用密钥 |
@@ -43,7 +43,7 @@ use_cases:
 ### 查app用户与lyy、ls系统用户关联关系
 
 ```sql
-select* from xiaole_life_user_relate xlur  where platform_user_id ='2200009261' and subject_platform ='leyaoyao'order by create_time  desc
+select* FROM xiaole_life_user_relate xlur  where platform_user_id ='2200009261' and subject_platform ='leyaoyao'order by create_time  desc
 ```
 
 ## 索引

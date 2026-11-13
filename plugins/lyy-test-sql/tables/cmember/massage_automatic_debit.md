@@ -69,4 +69,4 @@ select * from massage_automatic_debit where  created >= '2026-3-3' and user_id =
 - INDEX: order_no
 - INDEX: created
 - INDEX: sign_user_id
-- INDEX: (order_no, id)
+- INDEX: (order_no, id DESC)

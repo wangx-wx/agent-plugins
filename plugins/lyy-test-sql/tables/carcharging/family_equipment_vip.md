@@ -3,9 +3,9 @@ table: family_equipment_vip
 database: carcharging
 domain: 汽充桩
 dbDictId: 10131
-description: 家充设备收费
+description: 家充设备收费记录
 use_cases:
-  - 家充设备活动表
+  - 家充设备收费记录
 ---
 
 # family_equipment_vip
@@ -23,7 +23,7 @@ use_cases:
 | created | timestamp without time zone | 创建时间 |
 | created_by | bigint | 创建人 |
 | updated | timestamp without time zone | 修改时间 |
-| updated_by | bigint | 创建人 |
+| updated_by | bigint | 修改人 |
 | organization_id | bigint | 组织Id |
 | deleted | boolean | 软删除 |
 | insurance_type | integer | 保险类型 0无1次卡2日卡,3月卡,4年卡 |
@@ -41,7 +41,7 @@ use_cases:
 
 ## 参考 SQL
 
-### 家充设备活动表
+### 家充设备收费记录
 
 ```sql
 select * from  family_equipment_vip where equipment_code ='880240422'

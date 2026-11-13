@@ -3,8 +3,8 @@ table: lyy_charging_order_power
 database: massage_chair
 domain: 充电桩
 dbDictId: 10097
-description: 待补充
-use_cases: 充电订单对应功率表
+description: 充电订单对应功率表
+use_cases:
   - 充电订单对应功率过程
 ---
 

@@ -77,7 +77,7 @@ select * from automatic_debit_order where created >= '2026-3-3'  and user_id = 2
 - INDEX: channel_order_no
 - INDEX: (user_id, status)
 - INDEX: order_no
-- INDEX: (platform, channel_code, platform_user_id, status, id)
+- INDEX: (platform, channel_code, platform_user_id, status, id DESC)
 - INDEX: phone_number
 - INDEX: alipay_user_id
 - INDEX: (channel_code, platform, created)

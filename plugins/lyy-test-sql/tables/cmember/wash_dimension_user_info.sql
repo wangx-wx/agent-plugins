@@ -14,7 +14,7 @@ CREATE TABLE wash_dimension_user_info (
     updated_by numeric(10,0) NOT NULL
 );
 COMMENT ON COLUMN wash_dimension_user_info.id is 'ID';
-COMMENT ON COLUMN wash_dimension_user_info.user_id is '商家ID';
+COMMENT ON COLUMN wash_dimension_user_info.user_id is '用户ID';
 COMMENT ON COLUMN wash_dimension_user_info.activity_info is '活动相关信息';
 COMMENT ON COLUMN wash_dimension_user_info.created_time is '创建时间';
 COMMENT ON COLUMN wash_dimension_user_info.updated_time is '更新时间';

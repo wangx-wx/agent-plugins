@@ -18,7 +18,7 @@ use_cases:
 | merchant_id | numeric(12,0) | 商家ID |
 | store_id | numeric(12,0) | 场地ID |
 | day_limit_amount | numeric(11,2) | 日限制使用金额 |
-| month_limit_amount | numeric(11,2) | 日限制使用金额 |
+| month_limit_amount | numeric(11,2) | 月限制使用金额 |
 | create_time | timestamp without time zone | 创建时间 |
 | update_time | timestamp without time zone | 更新时间 |
 | update_by | numeric(12,0) | 待补充 |

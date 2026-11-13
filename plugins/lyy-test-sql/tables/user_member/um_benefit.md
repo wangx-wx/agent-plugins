@@ -40,7 +40,7 @@ use_cases:
 ### 权益类型
 
 ```sql
-select * from lyy.um_benefit where merchant_id ='1035814' order by create_time desc
+select * from um_benefit where merchant_id ='1035814' order by create_time desc
 ```
 
 ## 索引

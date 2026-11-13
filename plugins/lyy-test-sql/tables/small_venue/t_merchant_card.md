@@ -3,7 +3,7 @@ table: t_merchant_card
 database: small_venue
 domain: 多金宝
 dbDictId: 10142
-description: 待补充
+description: 多金宝商户会员信息
 use_cases:
   - 多金宝查询某个会员卡号信息
 ---

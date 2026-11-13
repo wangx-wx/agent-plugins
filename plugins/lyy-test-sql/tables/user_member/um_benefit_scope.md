@@ -31,7 +31,7 @@ use_cases:
 ### 权益范围
 
 ```sql
-select * from lyy.um_benefit_scope where benefit_id ='1152274125952294912'
+select * from um_benefit_scope where benefit_id ='1152274125952294912'
 ```
 
 ## 索引

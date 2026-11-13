@@ -69,4 +69,4 @@ select * from  infra_station where merchant_id =1036030 and station_id=1123364
 ## 索引
 
 - PK: id
-- INDEX: (station_id, deleted)
+- INDEX: (station_id DESC, deleted)

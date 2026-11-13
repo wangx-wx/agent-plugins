@@ -38,7 +38,7 @@ use_cases:
 ### 查设备初始化
 
 ```sql
-SELECT * FROM lyy.device WHERE device_id=？;
+SELECT * FROM device WHERE device_id='87150504';
 ```
 
 ## 索引
