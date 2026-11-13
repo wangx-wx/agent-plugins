@@ -38,7 +38,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 示例 SQL 无 WHERE 条件，实际使用需补 `merchant_id` 或工单号
 
 ## 参考 SQL
 

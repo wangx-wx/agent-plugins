@@ -29,7 +29,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 本表即 `promotion_activity_merchant` 记录对应的实际表
 
 ## 参考 SQL
 

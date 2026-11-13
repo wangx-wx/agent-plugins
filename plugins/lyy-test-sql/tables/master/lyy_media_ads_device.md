@@ -22,7 +22,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 表位于 `adempiere` schema
+- 按主键 `lyy_media_ads_device_id` 批量查
 
 ## 参考 SQL
 

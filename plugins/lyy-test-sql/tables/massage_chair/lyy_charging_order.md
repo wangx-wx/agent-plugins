@@ -73,7 +73,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 常用过滤字段：`out_trade_no`
 
 ## 参考 SQL
 

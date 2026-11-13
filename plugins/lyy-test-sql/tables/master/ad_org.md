@@ -86,7 +86,9 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 表位于 `adempiere` schema，查询需写 `adempiere.ad_org`
+- `value` 为商家账号/编号，支持模糊匹配
+- `ad_org_id` 为商家主键
 
 ## 参考 SQL
 

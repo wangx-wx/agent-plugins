@@ -39,7 +39,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 常用过滤字段：`telephone`
+- 其中 `telephone` 有索引
 
 ## 参考 SQL
 

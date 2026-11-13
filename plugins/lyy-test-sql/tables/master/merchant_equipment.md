@@ -78,7 +78,9 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 表位于 `adempiere` schema
+- 按 `equipment_value` 查商户设备
+- `unique_code` 上有部分索引（`WHERE device_type IN ('EXT','LYY2')`）
 
 ## 参考 SQL
 

@@ -31,7 +31,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 按 `unique_code` 查设备端口
 
 ## 参考 SQL
 

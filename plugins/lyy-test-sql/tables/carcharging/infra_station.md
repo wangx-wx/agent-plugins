@@ -56,7 +56,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 常用过滤字段：`merchant_id`、`station_id`
 
 ## 参考 SQL
 

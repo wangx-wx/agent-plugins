@@ -44,7 +44,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 表位于 `adempiere` schema
+- 按 `ad_org_id` 查体验期商户
 
 ## 参考 SQL
 

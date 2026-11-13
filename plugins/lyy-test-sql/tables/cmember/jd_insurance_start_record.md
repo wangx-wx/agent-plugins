@@ -37,7 +37,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 常用过滤字段：`user_id`、`create_time`
+- 其中 `user_id` 有索引
 
 ## 参考 SQL
 

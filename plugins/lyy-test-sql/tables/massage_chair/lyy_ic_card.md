@@ -53,7 +53,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 按 `card_no` + `merchant_id` 查 IC 卡
 
 ## 参考 SQL
 

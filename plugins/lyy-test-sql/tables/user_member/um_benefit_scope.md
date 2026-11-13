@@ -24,7 +24,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 库按 `merchant_id % 128` 分 4 个实例
+- 按 `benefit_id` 查该权益的适用范围
 
 ## 参考 SQL
 

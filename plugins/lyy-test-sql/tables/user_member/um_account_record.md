@@ -71,7 +71,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 库按 `merchant_id % 128` 分 4 个实例
+- 示例 SQL 无 WHERE 条件，实际使用需补 `merchant_id`、`user_id`、时间范围
 
 ## 参考 SQL
 

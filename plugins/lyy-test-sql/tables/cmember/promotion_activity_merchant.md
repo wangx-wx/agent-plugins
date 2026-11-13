@@ -31,7 +31,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 注意：本表示例 SQL 的 FROM 实为 `wash_activity_rule_equipment`，属源 Excel 表名转录错误
 
 ## 参考 SQL
 

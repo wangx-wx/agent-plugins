@@ -23,7 +23,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 表位于 `adempiere` schema
+- 按 `lyy_equipment_group_id` 查场地配置
 
 ## 参考 SQL
 

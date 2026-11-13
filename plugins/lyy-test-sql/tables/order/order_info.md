@@ -61,7 +61,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 按 `distributor_id` + `create_time` 查订单，该组合有索引
+- `(out_trade_no, create_time)` 有唯一索引
 
 ## 参考 SQL
 

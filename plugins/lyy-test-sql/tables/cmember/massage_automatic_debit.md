@@ -51,7 +51,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 常用过滤字段：`created`、`user_id`
+- 其中 `created` 有索引
 
 ## 参考 SQL
 

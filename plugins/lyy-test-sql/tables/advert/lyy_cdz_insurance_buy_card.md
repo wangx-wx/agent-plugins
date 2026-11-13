@@ -48,7 +48,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 常用过滤字段：`lyy_user_id`
+- 其中 `lyy_user_id` 有索引
 
 ## 参考 SQL
 

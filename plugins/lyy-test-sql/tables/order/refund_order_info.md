@@ -60,7 +60,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 按 `distributor_id` + `refund_time` 查退款
+- `refund_success_time` 无索引，大表过滤较慢
 
 ## 参考 SQL
 

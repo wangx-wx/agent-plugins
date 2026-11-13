@@ -43,7 +43,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 按天分区表，查询必须带 `day` 分区条件
+- 抖音与美团核销同表存储，按 `channel` 字段区分：`tiktok` / `meituan`
 
 ## 参考 SQL
 

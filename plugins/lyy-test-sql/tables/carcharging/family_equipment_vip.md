@@ -37,7 +37,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 按 `equipment_code` 查设备 VIP/保险/质保记录
 
 ## 参考 SQL
 

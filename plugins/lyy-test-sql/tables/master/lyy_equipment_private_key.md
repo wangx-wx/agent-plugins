@@ -28,7 +28,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 表位于 `adempiere` schema
+- 按 `unique_code` 唯一码查设备密钥
 
 ## 参考 SQL
 

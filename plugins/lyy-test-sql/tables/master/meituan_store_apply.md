@@ -46,7 +46,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 表位于 `adempiere` schema
+- 按 `lyy_distributor_id` + 审核/支付状态查美团授权
 
 ## 参考 SQL
 

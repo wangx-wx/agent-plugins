@@ -40,7 +40,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 常用过滤字段：`poi_id`、`isactive`、`sku_id`
+- 其中 `sku_id` 有索引
 
 ## 参考 SQL
 

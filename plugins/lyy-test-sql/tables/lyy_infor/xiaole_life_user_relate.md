@@ -36,7 +36,7 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- `subject_platform` 取值：`leshuang`、`leyaoyao`、`hantuo`、`le_charging`
 
 ## 参考 SQL
 

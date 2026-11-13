@@ -66,7 +66,9 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 表位于 `adempiere` schema
+- `ad_org_id` 注释为「废弃」，提现商家优先用 `payto_org_id`
+- `(payto_org_id, status)` 上有联合索引
 
 ## 参考 SQL
 

@@ -114,7 +114,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 按天分区表，查询必须带 `ds` 分区条件
+- 常配合 `distributor_id`、`e_code` 过滤
 
 ## 参考 SQL
 

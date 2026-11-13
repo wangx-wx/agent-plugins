@@ -41,7 +41,8 @@ use_cases:
 
 ## 查询规则
 
-- 待补充
+- 库按 `merchant_id % 128` 分 4 个实例
+- 按 `merchant_id` + `user_id` 查权益明细
 
 ## 参考 SQL
 
