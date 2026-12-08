@@ -1,5 +1,5 @@
 ---
-table: adempiere.payment_fee_deduction_equipment
+table: payment_fee_deduction_equipment
 database: master
 domain: 支付
 dbDictId: 10099
@@ -31,7 +31,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按外扣商户号查手续费扣减配置
 
 ## 参考 SQL

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sql-query": {
+      "type": "http",
+      "url": "https://oaips.leyaoyao.net/smx/eip/mcp",
+      "headers": {
+        "Authorization": "Bearer smx_7082b2201cdcd80c59a3b54f99fe5e7e67dd8431b3e7e8c96f11cbe7a9b70817"
+      }
+    }
+  }
+}

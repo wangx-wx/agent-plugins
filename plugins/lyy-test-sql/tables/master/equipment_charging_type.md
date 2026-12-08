@@ -1,5 +1,5 @@
 ---
-table: adempiere.equipment_charging_type
+table: equipment_charging_type
 database: master
 domain: 充电桩
 dbDictId: 10099
@@ -23,7 +23,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `lyy_equipment_group_id` 查场地配置
 
 ## 参考 SQL

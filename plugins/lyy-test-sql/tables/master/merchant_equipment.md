@@ -1,5 +1,5 @@
 ---
-table: adempiere.merchant_equipment
+table: merchant_equipment
 database: master
 domain: 充电桩
 dbDictId: 10099
@@ -78,7 +78,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `equipment_value` 查商户设备
 - `unique_code` 上有部分索引（`WHERE device_type IN ('EXT','LYY2')`）
 

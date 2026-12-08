@@ -1,5 +1,5 @@
 ---
-table: adempiere.lyy_swiftpass_merchant_detail
+table: lyy_swiftpass_merchant_detail
 database: master
 domain: 支付
 dbDictId: 10099
@@ -87,7 +87,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `ad_org_id` 查特约商户资料
 
 ## 参考 SQL

@@ -1,5 +1,5 @@
 ---
-table: adempiere.payment_info_config
+table: payment_info_config
 database: master
 domain: 支付
 dbDictId: 10099
@@ -32,7 +32,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按商户查 appid 路由配置
 
 ## 参考 SQL

@@ -24,7 +24,12 @@ use_cases:
 
 ## 查询规则
 
-- 库按 `merchant_id % 128` 分 4 个实例
+- **查询必须带 `merchant_id`**：它既是分库键（决定连哪个实例），也是数据收敛条件，缺了无法执行
+- 库按 `merchant_id % 128` 分 4 个实例，dbDictId 按取模结果路由：
+  - `0 ~ 31` → `user_member_1`（10108）
+  - `32 ~ 63` → `user_member_2`（10109）
+  - `64 ~ 95` → `user_member_3`（10110）
+  - `96 ~ 127` → `user_member_4`（10111）
 - 按 `benefit_id` 查该权益的适用范围
 
 ## 参考 SQL

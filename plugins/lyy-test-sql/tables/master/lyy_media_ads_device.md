@@ -1,5 +1,5 @@
 ---
-table: adempiere.lyy_media_ads_device
+table: lyy_media_ads_device
 database: master
 domain: 娱乐
 dbDictId: 10099
@@ -22,7 +22,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按主键 `lyy_media_ads_device_id` 批量查
 
 ## 参考 SQL

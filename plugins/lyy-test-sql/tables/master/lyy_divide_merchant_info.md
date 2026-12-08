@@ -1,5 +1,5 @@
 ---
-table: adempiere.lyy_divide_merchant_info
+table: lyy_divide_merchant_info
 database: master
 domain: 支付
 dbDictId: 10099
@@ -32,7 +32,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `ad_org_id` 查分账商户信息
 
 ## 参考 SQL

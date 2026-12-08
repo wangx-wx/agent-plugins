@@ -1,5 +1,5 @@
 ---
-table: adempiere.ad_org
+table: ad_org
 database: master
 domain: 充电桩
 dbDictId: 10099
@@ -86,8 +86,8 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema，查询需写 `adempiere.ad_org`
-- `value` 为商家账号/编号，支持模糊匹配
+- `value` 为商家账号/编号，商家账号以绑定手机号结尾
+- 按手机号查商家用 `value like '%手机号'`（不加尾部 `%`），加尾部 `%` 会命中账号中间包含该数字的其他商家
 - `ad_org_id` 为商家主键
 
 ## 参考 SQL
@@ -95,7 +95,7 @@ use_cases:
 ### 查询商家ID
 
 ```sql
-select * from ad_org  where value like '%17665126143%'
+select * from ad_org  where value like '%17665126143'
 ```
 
 ## 索引

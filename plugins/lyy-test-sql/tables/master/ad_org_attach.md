@@ -1,5 +1,5 @@
 ---
-table: adempiere.ad_org_attach
+table: ad_org_attach
 database: master
 domain: 充电桩
 dbDictId: 10099
@@ -40,7 +40,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `ad_org_id` 查商户扩展属性（如是否资金池商家）
 
 ## 参考 SQL

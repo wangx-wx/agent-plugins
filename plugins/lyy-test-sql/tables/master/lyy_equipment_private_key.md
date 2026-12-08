@@ -1,5 +1,5 @@
 ---
-table: adempiere.lyy_equipment_private_key
+table: lyy_equipment_private_key
 database: master
 domain: 设备
 dbDictId: 10099
@@ -28,7 +28,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `unique_code` 唯一码查设备密钥
 
 ## 参考 SQL
@@ -36,7 +35,7 @@ use_cases:
 ### 查设备密钥
 
 ```sql
-SELECT lyy_equipment_private_key_id, unique_code, private_key, password FROM adempiere.lyy_equipment_private_key WHERE unique_code='0000000087150504';
+SELECT lyy_equipment_private_key_id, unique_code, private_key, password FROM lyy_equipment_private_key WHERE unique_code='0000000087150504';
 ```
 
 ## 索引

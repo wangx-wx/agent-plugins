@@ -1,5 +1,5 @@
 ---
-table: adempiere.agent_equipment
+table: agent_equipment
 database: master
 domain: 充电桩
 dbDictId: 10099
@@ -36,7 +36,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `equipment_value` 查代理商设备
 
 ## 参考 SQL

@@ -3,7 +3,7 @@
 -- 业务分类：娱乐
 -- 使用场景：查询美团授权记录
 
-CREATE TABLE adempiere.meituan_store_apply (
+CREATE TABLE meituan_store_apply (
     meituan_store_apply_id numeric(10,0) NOT NULL,
     lyy_distributor_id numeric(10,0) NOT NULL,
     lyy_equipment_group_id numeric(10,0) NOT NULL,
@@ -34,33 +34,33 @@ CREATE TABLE adempiere.meituan_store_apply (
     multi_point smallint,
     meituan_shop_id numeric(30,0)
 );
-COMMENT ON COLUMN adempiere.meituan_store_apply.lyy_distributor_id is '商户id';
-COMMENT ON COLUMN adempiere.meituan_store_apply.lyy_equipment_group_id is '场地id';
-COMMENT ON COLUMN adempiere.meituan_store_apply.meituan_store_id is '美团店铺id';
-COMMENT ON COLUMN adempiere.meituan_store_apply.pay_status is '支付状态：Prepare待支付，Pay已支付';
-COMMENT ON COLUMN adempiere.meituan_store_apply.meituan_store_order_id is '业务订单id';
-COMMENT ON COLUMN adempiere.meituan_store_apply.apply_status is '申请状态：Applying申请中，Refuse审核不通过，Pass已通过';
-COMMENT ON COLUMN adempiere.meituan_store_apply.lyy_district_id is '地区id';
-COMMENT ON COLUMN adempiere.meituan_store_apply.district_info is '地区信息';
-COMMENT ON COLUMN adempiere.meituan_store_apply.address is '商户地址';
-COMMENT ON COLUMN adempiere.meituan_store_apply.phone_number is '商户电话';
-COMMENT ON COLUMN adempiere.meituan_store_apply.package_info is '套餐信息数组';
-COMMENT ON COLUMN adempiere.meituan_store_apply.store_img is '店铺图片url数组';
-COMMENT ON COLUMN adempiere.meituan_store_apply.remark is '备注';
-COMMENT ON COLUMN adempiere.meituan_store_apply.is_del is '是否删除：Y/N';
-COMMENT ON COLUMN adempiere.meituan_store_apply.branch_store_name is '分店名称';
-COMMENT ON COLUMN adempiere.meituan_store_apply.business_time is '营业时间：记录{开始时间:startTime,结束时间:endTime}';
-COMMENT ON COLUMN adempiere.meituan_store_apply.is_await_pay is '是否待支付';
-COMMENT ON COLUMN adempiere.meituan_store_apply.channel is '0 旧核销，1 新核销';
-COMMENT ON COLUMN adempiere.meituan_store_apply.bid is '美团商家Id';
-COMMENT ON COLUMN adempiere.meituan_store_apply.migrate_status is '1:已迁移美团op';
-COMMENT ON COLUMN adempiere.meituan_store_apply.op_poi_id is '美团op门店id';
-COMMENT ON COLUMN adempiere.meituan_store_apply.op_customer_id is '美团op客户id';
-COMMENT ON COLUMN adempiere.meituan_store_apply.multi_point is '1:多经点位';
-COMMENT ON COLUMN adempiere.meituan_store_apply.meituan_shop_id is '美团门店shop_id';
-COMMENT ON TABLE adempiere.meituan_store_apply is '美团店铺申请表';
-CREATE INDEX idx_meituan_store_apply_op_poi_id ON adempiere.meituan_store_apply USING btree (op_poi_id);
-CREATE INDEX idx_meituan_store_apply_district_id ON adempiere.meituan_store_apply USING btree (lyy_district_id);
-CREATE UNIQUE INDEX meituan_store_apply_pkey ON adempiere.meituan_store_apply USING btree (meituan_store_apply_id);
-CREATE INDEX meituan_store_apply_group_status_idx ON adempiere.meituan_store_apply USING btree (lyy_equipment_group_id, apply_status);
-CREATE INDEX idx_meituan_store_apply_lyy_distributor_id ON adempiere.meituan_store_apply USING btree (lyy_distributor_id);
+COMMENT ON COLUMN meituan_store_apply.lyy_distributor_id is '商户id';
+COMMENT ON COLUMN meituan_store_apply.lyy_equipment_group_id is '场地id';
+COMMENT ON COLUMN meituan_store_apply.meituan_store_id is '美团店铺id';
+COMMENT ON COLUMN meituan_store_apply.pay_status is '支付状态：Prepare待支付，Pay已支付';
+COMMENT ON COLUMN meituan_store_apply.meituan_store_order_id is '业务订单id';
+COMMENT ON COLUMN meituan_store_apply.apply_status is '申请状态：Applying申请中，Refuse审核不通过，Pass已通过';
+COMMENT ON COLUMN meituan_store_apply.lyy_district_id is '地区id';
+COMMENT ON COLUMN meituan_store_apply.district_info is '地区信息';
+COMMENT ON COLUMN meituan_store_apply.address is '商户地址';
+COMMENT ON COLUMN meituan_store_apply.phone_number is '商户电话';
+COMMENT ON COLUMN meituan_store_apply.package_info is '套餐信息数组';
+COMMENT ON COLUMN meituan_store_apply.store_img is '店铺图片url数组';
+COMMENT ON COLUMN meituan_store_apply.remark is '备注';
+COMMENT ON COLUMN meituan_store_apply.is_del is '是否删除：Y/N';
+COMMENT ON COLUMN meituan_store_apply.branch_store_name is '分店名称';
+COMMENT ON COLUMN meituan_store_apply.business_time is '营业时间：记录{开始时间:startTime,结束时间:endTime}';
+COMMENT ON COLUMN meituan_store_apply.is_await_pay is '是否待支付';
+COMMENT ON COLUMN meituan_store_apply.channel is '0 旧核销，1 新核销';
+COMMENT ON COLUMN meituan_store_apply.bid is '美团商家Id';
+COMMENT ON COLUMN meituan_store_apply.migrate_status is '1:已迁移美团op';
+COMMENT ON COLUMN meituan_store_apply.op_poi_id is '美团op门店id';
+COMMENT ON COLUMN meituan_store_apply.op_customer_id is '美团op客户id';
+COMMENT ON COLUMN meituan_store_apply.multi_point is '1:多经点位';
+COMMENT ON COLUMN meituan_store_apply.meituan_shop_id is '美团门店shop_id';
+COMMENT ON TABLE meituan_store_apply is '美团店铺申请表';
+CREATE INDEX idx_meituan_store_apply_op_poi_id ON meituan_store_apply USING btree (op_poi_id);
+CREATE INDEX idx_meituan_store_apply_district_id ON meituan_store_apply USING btree (lyy_district_id);
+CREATE UNIQUE INDEX meituan_store_apply_pkey ON meituan_store_apply USING btree (meituan_store_apply_id);
+CREATE INDEX meituan_store_apply_group_status_idx ON meituan_store_apply USING btree (lyy_equipment_group_id, apply_status);
+CREATE INDEX idx_meituan_store_apply_lyy_distributor_id ON meituan_store_apply USING btree (lyy_distributor_id);

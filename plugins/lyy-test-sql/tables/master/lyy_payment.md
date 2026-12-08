@@ -1,5 +1,5 @@
 ---
-table: adempiere.lyy_payment
+table: lyy_payment
 database: master
 domain: 支付
 dbDictId: 10099
@@ -66,7 +66,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - `ad_org_id` 注释为「废弃」，提现商家优先用 `payto_org_id`
 - `(payto_org_id, status)` 上有联合索引
 

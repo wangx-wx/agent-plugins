@@ -1,5 +1,5 @@
 ---
-table: adempiere.meituan_store_apply
+table: meituan_store_apply
 database: master
 domain: 娱乐
 dbDictId: 10099
@@ -46,7 +46,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `lyy_distributor_id` + 审核/支付状态查美团授权
 
 ## 参考 SQL

@@ -1,5 +1,5 @@
 ---
-table: adempiere.experience_merchant_list
+table: experience_merchant_list
 database: master
 domain: 支付
 dbDictId: 10099
@@ -44,7 +44,6 @@ use_cases:
 
 ## 查询规则
 
-- 表位于 `adempiere` schema
 - 按 `ad_org_id` 查体验期商户
 
 ## 参考 SQL
